@@ -1,0 +1,487 @@
+/* General reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Body styling */
+body.home-page {
+  background-image: url('backimage.jpeg');
+  background-attachment: fixed;
+  background-position: center center;
+  background-repeat: no-repeat;
+  background-size: cover;
+
+  font-family: 'Georgia', serif;
+  color: #3b2f2f;
+  line-height: 1.6;
+  margin: 0;
+  padding: 0;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-height: 100vh;
+  overflow-x: hidden;
+}
+
+/* Navigation bar */
+nav {
+  background: linear-gradient(135deg, #c19a6b 0%, #e3c18f 100%);
+  padding: 15px 30px;
+  text-align: center;
+  border-radius: 15px;
+  margin: 40px auto 30px;
+  box-shadow: 0 0 20px rgba(255, 215, 0, 0.6);
+  max-width: 95%;
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+  border: 2px solid goldenrod;
+  animation: glowNav 4s infinite ease-in-out;
+}
+
+@keyframes glowNav {
+  0%, 100% {
+    box-shadow: 0 0 20px gold;
+  }
+  50% {
+    box-shadow: 0 0 35px #ffd700;
+  }
+}
+
+nav a {
+  color: #fff8dc;
+  text-decoration: none;
+  margin: 0 12px;
+  font-weight: bold;
+  font-size: 1.2em;
+  transition: transform 0.3s ease, color 0.3s ease;
+}
+
+nav a:hover {
+  color: #ffdd57;
+  transform: scale(1.1);
+}
+
+/* Header style */
+header h1 {
+  text-align: center;
+  font-size: 2.5em;
+  margin: 20px 0;
+  color: #fff8dc;
+  text-shadow: 3px 3px 6px #000;
+}
+
+/* Hero Title */
+.main-title {
+  font-size: 3rem;
+  color: #fffacd;
+  text-shadow: 4px 4px 8px #000, 0 0 10px gold;
+  margin-top: 40px;
+  margin-bottom: 60px; /* increased space below heading */
+  text-align: center;
+  animation: titleGlow 3s infinite alternate ease-in-out;
+}
+
+
+@keyframes titleGlow {
+  from {
+    text-shadow: 2px 2px 4px #000, 0 0 10px gold;
+  }
+  to {
+    text-shadow: 2px 2px 6px #000, 0 0 20px #ffdf00;
+  }
+}
+
+/* Main content area */
+main {
+  background: rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  padding: 40px;
+  border-radius: 16px;
+  box-shadow: 0 0 20px rgba(255, 215, 0, 0.3);
+  width: 90%;
+  max-width: 1000px;
+  margin: 0 auto 50px auto;
+  border: 1px solid rgba(255, 215, 0, 0.3);
+  transition: transform 0.4s ease;
+  text-align: left; /* important for list alignment */
+}
+
+main ul {
+  margin: 20px 0;
+  padding-left: 40px;
+  list-style-type: disc;
+}
+main li {
+  margin-bottom: 10px;
+  line-height: 1.6;
+}
+
+
+main:hover {
+  transform: scale(1.01);
+}
+
+/* Responsive text size */
+@media (max-width: 768px) {
+  nav {
+    flex-direction: column;
+    padding: 12px;
+    gap: 12px;
+  }
+
+  nav a {
+    font-size: 1.1em;
+  }
+
+  .main-title {
+    font-size: 2.2rem;
+  }
+
+  header h1 {
+    font-size: 1.8rem;
+  }
+
+  main {
+    padding: 25px;
+  }
+}
+
+body {
+  margin: 500;
+  font-family: 'Segoe UI', sans-serif;
+  background-color: #fdf6e3;
+}
+
+header {
+  background-color: #4b2e00;
+  padding: 15px;
+  text-align: center;
+}
+
+header h1 {
+  color: #fff0c1;
+  margin: 0;
+}
+
+nav {
+  margin-top: 10px;
+}
+
+nav a {
+  text-decoration: none;
+  margin: 0 12px;
+  color: #ffe08a;
+  font-weight: bold;
+}
+
+nav a.active {
+  text-decoration: underline;
+}
+
+.pharaohs-section {
+  display: flex;
+  justify-content:space-around ;
+  flex-wrap: wrap;
+  padding: 0;
+  background: none;
+  background-color: transparent;
+  border: none;
+}
+
+.pharaoh-card {
+  max-width: 350px;
+  margin: 20px;
+  border: 2px solid #c19a6b;
+  padding: 20px;
+  border-radius: 10px;
+  background: none;
+  background-color:transparent;
+  text-align: center;
+}
+
+.pharaoh-card img {
+  width: 200px;
+  height: auto;
+  border-radius: 8px;
+  margin-bottom: 10px;
+  
+}
+.video-wrapper{
+  margin-top: 10px;
+}
+.video-wrapper iframe{
+  max-width: 100%;
+  border-radius: 8px;
+}
+.highlighted {
+  border: 3px solid #b68e0c;
+  background-color: #fff3d1;
+  transition: 1.0s ease;
+}
+/* Glittery highlight effect on click */
+.highlighted {
+  position: relative;
+  border: 3px solid gold;
+  background: linear-gradient(135deg, #030301, #ffd700, #fff8dc);
+  animation: glitter 1.2s infinite linear;
+  transition: all 0.4s ease;
+}
+
+/* Glitter animation */
+@keyframes glitter {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+/* Make sure the background glows */
+.pharaoh-card.highlighted::before {
+  content: '';
+  position: absolute;
+  top: -5px;
+  left: -5px;
+  right: -5px;
+  bottom: -5px;
+  background: radial-gradient(circle, rgba(255, 215, 0, 0.4) 0%, transparent 70%);
+  z-index: -1;
+  animation: pulse-glow 2s infinite ease-in-out;
+  border-radius: 12px;
+}
+
+/* Pulse glow effect */
+@keyframes pulse-glow {
+  0%, 100% {
+    opacity: 0.6;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 1;
+    transform: scale(1.03);
+  }
+}
+/* === Tutankhamun Card Styling === */
+.tutankhamun-card {
+  position: relative;
+  background: #1a0f0a;
+  color: white;
+  border: 2px solid #ffd700;
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: 0 0 10px #ffae00;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.tutankhamun-card:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 25px gold;
+}
+.cleopatra-card{
+  position: relative;
+  background: #1a0f0a;
+  color: white;
+  border: 2px solid #ffd700;
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: 0 0 10px #ffae00;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+.cleopatra-card:hover{
+  transform: scale(1.05);
+  box-shadow: 0 0 25px gold;
+}
+.ramses.card{
+position: relative;
+  background: #1a0f0a;
+  color: white;
+  border: 2px solid #ffd700;
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: 0 0 10px #ffae00;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+.ramses-card:hover{
+  transform: scale(1.05);
+  box-shadow: 0 0 25px gold;
+}
+.ramses-img{
+  width: 0px;
+  height: auto;
+}
+
+
+
+
+
+
+
+/* Info reveal animation */
+.tutankhamun-card .info {
+  z-index: 1;
+  position: relative;
+  background: rgba(0,0,0,0.7);
+  padding: 10px;
+  color: #fff;
+  margin-top: 10px;
+  border-radius: 10px;
+  animation: burnIn 2s forwards;
+  display: none;
+}
+
+.tutankhamun-card .info.show {
+  display: block;
+}
+.glow {
+  box-shadow: 0 0 15px gold;
+  transition: box-shadow 0.3s ease;
+}
+
+@keyframes burnIn {
+  from {
+    opacity: 0;
+    transform: scale(0.8) rotate(-5deg);
+    filter: brightness(0.5) blur(2px);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1) rotate(0deg);
+    filter: brightness(1) blur(0);
+  }
+}
+
+.tutankhamun-card button {
+  z-index: 1;
+  position: relative;
+  margin-top: 10px;
+  padding: 8px 15px;
+  background: #ffae00;
+  color: black;
+  font-weight: bold;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+body {
+  background-image: url('hallway.jpeg');
+  background-size : cover;
+  background-position:center;
+  background-repeat: no-repeat;
+
+}
+/* GODS SECTION */
+
+.gods-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 2rem;
+  padding: 2rem;
+  text-align: center;
+}
+
+.god-card {
+  background: #eeaa72d7;
+  border: 2px solid goldenrod;
+  border-radius: 12px;
+  padding: 1rem;
+  transition: transform 0.3s, box-shadow 0.3s;
+  box-shadow: 0 0 10px rgba(255, 215, 0, 0.2);
+}
+
+.god-card:hover {
+  transform: scale(1.05);
+  box-shadow: 200 200 200px rgba(255, 215, 0, 0.6);
+}
+
+.god-card img {
+  max-width: 200px;
+  margin-bottom: 0.5rem;
+  filter: drop-shadow(0 0 5px gold);
+}
+
+.god-card h2 {
+  color: gold;
+  margin: 0.5rem 0;
+}
+ body.temple-page { 
+  margin: 0;
+  font-family: 'Papyrus', serif;
+  color: #f5deb3;
+  text-align: center;
+  overflow-x: hidden;
+} ;
+
+
+.temple-title {
+  margin-top: 2rem;
+  font-size: 2.5rem;
+  text-shadow: 2px 2px 4px #000;
+}.temple-container {
+  display: flex;
+  justify-content: space-around;
+  padding: 40px;
+  background-color: transparent; /* backdrop */
+  
+}
+.temple-door {
+  position: relative;
+  width: 200px;
+  height: 300px;
+  background-size: cover;
+  background-image: url(luxor.jpeg);
+  background-position: center;
+  border: 2px solid goldenrod;
+  cursor: pointer;
+  overflow: hidden;
+  transition: transform 1s ease, box-shadow 0.5 ease;
+  perspective: 800px;
+  overflow: hidden;
+  border-radius: 10px;
+}
+
+.temple-door h2 {
+  text-align: center;
+  color: white;
+  background-color: rgba(12, 9, 9, 0.5);
+  margin: 0;
+  padding: 5px;
+}.temple-door:hover{
+  box-shadow: 0 0 30px 10px gold;
+}
+
+/* Animation when clicked */
+.temple-door.door-open {
+  transform: 
+  (360deg);
+}
+
+/* Info panel appears after door opens */
+.temple-info {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background: rgb(92, 16, 16);
+  color: rgba(253, 251, 251, 0.993);
+  padding: 20px;
+  width: 180px;
+  text-align: center;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 10s ease s;
+}
+
+.temple-door.door-open .temple-info {
+  opacity: 1;
+  pointer-events: auto;
+}
